@@ -27,14 +27,7 @@
         0
       ],
       "id": "37816b5b-d218-46c8-8fff-a77e2a2515a0",
-      "name": "Get many messages",
-      "webhookId": "3a763d98-70a8-4ff6-919c-a79b04014663",
-      "credentials": {
-        "gmailOAuth2": {
-          "id": "dyiFlprbxT2Fp6Hl",
-          "name": "Gmail account"
-        }
-      }
+      "name": "Get many messages"
     },
     {
       "parameters": {
@@ -69,13 +62,7 @@
         208
       ],
       "id": "fd0e9a94-77a0-450d-96f5-ba7bac14f117",
-      "name": "OpenAI Chat Model",
-      "credentials": {
-        "openAiApi": {
-          "id": "byXTDlYtnIYexNxu",
-          "name": "OpenAI account"
-        }
-      }
+      "name": "OpenAI Chat Model"
     },
     {
       "parameters": {
@@ -99,7 +86,7 @@
     },
     {
       "parameters": {
-        "sendTo": "wallacemaximus9@gmail.com",
+        "sendTo": "your-email@gmail.com",
         "subject": "Your 5 unread emails",
         "emailType": "text",
         "message": "=\n{{ $json.output.map((item, index) => `${index + 1}. ${item}`).join('\\n\\n') }}\n",
@@ -114,14 +101,7 @@
         0
       ],
       "id": "0150475c-aac0-45ae-9b53-3f0a034f5ad5",
-      "name": "Send a message",
-      "webhookId": "5c626f2f-bc52-4c1b-8f22-d93e29838933",
-      "credentials": {
-        "gmailOAuth2": {
-          "id": "dyiFlprbxT2Fp6Hl",
-          "name": "Gmail account"
-        }
-      }
+      "name": "Send a message"
     }
   ],
   "pinData": {},
@@ -189,10 +169,8 @@
   },
   "versionId": "a01bc9ea-c52e-4cb5-86e2-a012f3ee4823",
   "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "cb4829a1b630638c995934d39d4d4856705ff1d1a705ea7964c26872c3eae0e5"
+    "templateCredsSetupCompleted": true
   },
   "nodeGroups": [],
-  "id": "bDmkhwtTVUSKAjzF",
   "tags": []
 }
